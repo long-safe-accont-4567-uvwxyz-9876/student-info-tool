@@ -1,0 +1,16 @@
+{
+  "name": "学生信息生成工具",
+  "short_name": "学生信息工具",
+  "description": "输入姓名、学号、照片，一键生成Excel表格和Word文档",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4CAF50",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
